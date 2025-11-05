@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <button id="dark-mode-toggle" class="toggle-btn">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section-home">
+        <div class="container center-text">
+          <img
+            class="profile-pic"
+            src="/img/profile.jpg"
+            alt="profile picture"
+          />
+          <h1 class="primary-heading">Nuoyi Lu's Home Page</h1>
+          <p>Hello, I am Nuoyi Lu:)</p>
+          <p>Welcome to my personal introduction!</p>
+          <button class="btn">
+            <a href="#about">Scroll down</a>
+          </button>
+        </div>
+      </section>
+
+      <section id="about" class="section-about">
+        <div class="container center-text">
+          <h2 class="secondary-heading">About Me</h2>
+          <p>
+            I am an overseas marketing specialist, focusing on influencer
+            marketing. <br />My role is to build bridges between brands and
+            influencers.<br />
+            My undergraduate degree is in Data Science. I enjoy learning new
+            skills, reading books and sleeping~
+          </p>
+        </div>
+      </section>
+
+      <section id="experience" class="section-experience">
+        <div class="container center-text">
+          <h2 class="secondary-heading">Experience</h2>
+          <ul class="experience-list">
+            <li>
+              TikTok Influencer Business Development at a home fitness
+              brand(2023.08 - 2024.10)
+            </li>
+            <li>
+              Influencer Marketing Specialist at a small pets brand(2025.02 -
+              2025.08)
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="section-skills">
+        <div class="container center-text">
+          <h2 class="secondary-heading">Skills</h2>
+          <ul class="skills-list">
+            <li>Programming: HTML, CSS, Python</li>
+            <li>Languages: CET-6,CET-4</li>
+            <li>
+              Others: Microsoft Office, Canva, CapCut, ChatGPT, Gemini, Claude
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="blog" class="section-blog">
+        <div class="container center-text">
+          <h2 class="secondary-heading">Blog</h2>
+          <a href="https://ryluiiwan.com">Visit my personal blogs</a>
+        </div>
+      </section>
+
+      <section id="contact" class="section-contact">
+        <div class="contact container center-text">
+          <h2 class="secondary-heading">Contact Me</h2>
+          <p>
+            <ion-icon class="icon" name="mail-outline"></ion-icon>
+            <a class="email-link" href="mailto:ryluiiwan348@gmail.com"
+              >ryluiiwan348@gmail.com</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Nuoyi Lu. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
